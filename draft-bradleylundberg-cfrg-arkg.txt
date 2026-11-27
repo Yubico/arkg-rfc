@@ -5,7 +5,7 @@
 Crypto Forum                                            E. Lundberg, Ed.
 Internet-Draft                                                J. Bradley
 Intended status: Informational                                    Yubico
-Expires: 6 January 2027                                      5 July 2026
+Expires: 31 May 2027                                    27 November 2026
 
 
         The Asynchronous Remote Key Generation (ARKG) algorithm
@@ -54,7 +54,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 6 January 2027.
+   This Internet-Draft will expire on 31 May 2027.
 
 Copyright Notice
 
@@ -2123,15 +2123,30 @@ Acknowledgements
 
 Document History
 
-   -11 * Editorial fixes. * Clarified meaning of COSE algorithm
-   identifiers for signing algorithms, and added "walk-through" examples
-   of usage. * Added subsection "Security Properties" to Security
-   Considerations. * Added subsection "Secret Values" to Security
-   Considerations. * Added subsection "KEM Ciphertext Integrity" to
-   Security Considerations. * Added subsection "Public Seed Secrecy" to
-   Privacy Considerations. * Updated "Split Signing Algorithms for COSE"
-   reference from individual-draft to WG draft. * Fixed undefined
-   references WebAuthn, FIPS 180-4 and FIPS 202.
+   -12
+
+   *  Editorial fixes.
+
+   -11
+
+   *  Editorial fixes.
+
+   *  Clarified meaning of COSE algorithm identifiers for signing
+      algorithms, and added "walk-through" examples of usage.
+
+   *  Added subsection "Security Properties" to Security Considerations.
+
+   *  Added subsection "Secret Values" to Security Considerations.
+
+   *  Added subsection "KEM Ciphertext Integrity" to Security
+      Considerations.
+
+   *  Added subsection "Public Seed Secrecy" to Privacy Considerations.
+
+   *  Updated "Split Signing Algorithms for COSE" reference from
+      individual-draft to WG draft.
+
+   *  Fixed undefined references WebAuthn, FIPS 180-4 and FIPS 202.
 
    -10
 
